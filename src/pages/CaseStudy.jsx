@@ -2,7 +2,7 @@ import React from 'react';
 import { THEME_CSS } from './theme.js';
 import Nav from './Nav.jsx';
 
-const CSS = "html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:#1A0129;color:#FBF6EF;font-family:Inter,system-ui,sans-serif}*{box-sizing:border-box}a{color:#FFC880}a:hover{color:#FBF6EF}h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}\n.gbg{background-image:linear-gradient(rgba(157,78,221,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(157,78,221,.08) 1px,transparent 1px);background-size:48px 48px}\n@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}@keyframes fade{from{opacity:0}to{opacity:1}}\n.rv{animation:up .8s cubic-bezier(.2,.7,.2,1) both}@supports (animation-timeline:view()){.rv{animation-timeline:view();animation-range:entry 0% entry 40%}}\n.btn{transition:transform .2s}.btn:hover{transform:translateY(-2px)}.thumb{transition:transform .3s,box-shadow .3s;cursor:zoom-in}.thumb:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.35)}\n.cs2,.g3,.ov4,.rs{display:grid;gap:20px}.rs{grid-template-columns:repeat(2,minmax(0,1fr))}\n@media(min-width:760px){.cs2{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.ov4{grid-template-columns:repeat(4,minmax(0,1fr))}.rs{grid-template-columns:repeat(3,minmax(0,1fr))}}\ninput[type=range].ba{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;background:transparent;cursor:ew-resize;opacity:0}\n\n@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}" + THEME_CSS;
+const CSS = "html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:#1A0129;color:#FBF6EF;font-family:var(--font-body)}*{box-sizing:border-box}a{color:#FFC880}a:hover{color:#FBF6EF}h1,h2,h3{font-family:var(--font-heading)}\n.gbg{background-image:linear-gradient(rgba(157,78,221,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(157,78,221,.08) 1px,transparent 1px);background-size:48px 48px}\n@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}@keyframes fade{from{opacity:0}to{opacity:1}}\n.rv{animation:up .8s cubic-bezier(.2,.7,.2,1) both}@supports (animation-timeline:view()){.rv{animation-timeline:view();animation-range:entry 0% entry 40%}}\n.btn{transition:transform .2s}.btn:hover{transform:translateY(-2px)}.thumb{transition:transform .3s,box-shadow .3s;cursor:zoom-in}.thumb:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.35)}\n.cs2,.g3,.ov4,.rs{display:grid;gap:20px}.rs{grid-template-columns:repeat(2,minmax(0,1fr))}\n@media(min-width:760px){.cs2{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.ov4{grid-template-columns:repeat(4,minmax(0,1fr))}.rs{grid-template-columns:repeat(3,minmax(0,1fr))}}\ninput[type=range].ba{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;background:transparent;cursor:ew-resize;opacity:0}\n\n@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}" + THEME_CSS;
 
 export default class CaseStudyPage extends React.Component {
   constructor(props) {
@@ -77,12 +77,12 @@ export default class CaseStudyPage extends React.Component {
             <div style={{ position: "absolute", right: "-120px", top: "-80px", width: "520px", height: "520px", borderRadius: "50%", border: "1.5px solid rgba(157,78,221,.35)" }}>
             </div>
             <div style={{ position: "absolute", right: "8%", top: "18%", width: "230px", height: "150px", border: "2px solid #FFC880", borderRadius: "6px" }}>
-              <span style={{ position: "absolute", top: "-26px", left: "-2px", padding: "3px 8px", background: "#FFC880", color: "#1A0129", font: "600 12px 'JetBrains Mono', monospace" }}>
+              <span style={{ position: "absolute", top: "-26px", left: "-2px", padding: "3px 8px", background: "#FFC880", color: "#1A0129", font: "600 12px var(--font-body)" }}>
                 person · 0.92 · 3.4 m
               </span>
             </div>
             <div style={{ position: "absolute", right: "30%", top: "40%", width: "120px", height: "120px", border: "2px dashed #A8A2AB", borderRadius: "6px" }}>
-              <span style={{ position: "absolute", top: "-26px", left: "-2px", padding: "3px 8px", background: "#A8A2AB", color: "#1A0129", font: "600 12px 'JetBrains Mono', monospace" }}>
+              <span style={{ position: "absolute", top: "-26px", left: "-2px", padding: "3px 8px", background: "#A8A2AB", color: "#1A0129", font: "600 12px var(--font-body)" }}>
                 bench · 0.81
               </span>
             </div>
@@ -94,10 +94,10 @@ export default class CaseStudyPage extends React.Component {
               </svg>
               All projects
             </a>
-            <p className="rv" style={{ margin: "0 0 16px", fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#FFC880" }}>
+            <p className="rv" style={{ margin: "0 0 16px", fontFamily: "var(--font-body)", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#FFC880" }}>
               Case study · Robotics · 2026
             </p>
-            <h1 className="rv" style={{ margin: "0", maxWidth: "820px", fontSize: "clamp(40px, 7vw, 80px)", lineHeight: "1.02", letterSpacing: "-0.03em" }}>
+            <h1 className="rv" style={{ margin: "0", maxWidth: "820px", fontSize: "clamp(30px, 4.5vw, 48px)", lineHeight: "1.02", letterSpacing: "-0.03em" }}>
               SASE Delivery Robot
             </h1>
             <p className="rv" style={{ margin: "20px 0 0", maxWidth: "620px", fontSize: "20px", lineHeight: "1.55", color: "#CBC2D2" }}>
@@ -111,7 +111,7 @@ export default class CaseStudyPage extends React.Component {
         <main>
           <section aria-labelledby="ov-h" className="lt" style={{ padding: "96px 20px 48px", background: "#FBF6EF" }}>
             <div style={{ maxWidth: "760px", margin: "0 auto" }}>
-              <h2 id="ov-h" className="rv" style={{ margin: "0 0 20px", fontSize: "32px", letterSpacing: "-0.02em" }}>
+              <h2 id="ov-h" className="rv" style={{ margin: "0 0 20px", fontSize: "28px", letterSpacing: "-0.02em" }}>
                 Overview
               </h2>
               <p className="rv" style={{ margin: "0", fontSize: "19px", lineHeight: "1.8", color: "#5B4863" }}>
@@ -156,7 +156,7 @@ export default class CaseStudyPage extends React.Component {
           <section aria-label="Challenge and solution" className="lt" style={{ padding: "48px 20px 96px", background: "#FBF6EF" }}>
             <div className="cs2" style={{ maxWidth: "1100px", margin: "0 auto" }}>
               <article className="rv" style={{ padding: "36px", borderRadius: "24px", background: "#1A0129", color: "#FBF6EF" }}>
-                <p style={{ margin: "0 0 12px", fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#FFC880" }}>
+                <p style={{ margin: "0 0 12px", fontFamily: "var(--font-body)", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#FFC880" }}>
                   The challenge
                 </p>
                 <h3 style={{ margin: "0 0 16px", fontSize: "26px", lineHeight: "1.25" }}>
@@ -167,7 +167,7 @@ export default class CaseStudyPage extends React.Component {
                 </p>
               </article>
               <article className="rv" style={{ padding: "36px", borderRadius: "24px", background: "#5A189A", color: "#FBF6EF" }}>
-                <p style={{ margin: "0 0 12px", fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#FBF6EF" }}>
+                <p style={{ margin: "0 0 12px", fontFamily: "var(--font-body)", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#FBF6EF" }}>
                   The solution
                 </p>
                 <h3 style={{ margin: "0 0 16px", fontSize: "26px", lineHeight: "1.25" }}>
@@ -188,7 +188,7 @@ export default class CaseStudyPage extends React.Component {
                 {(v.tools || []).map((t, $index) => (
                   <React.Fragment key={$index}>
                     <li style={{ display: "flex", alignItems: "center", gap: "10px", padding: "12px 18px", borderRadius: "14px", border: "1px solid rgba(157,78,221,.25)", background: "rgba(251,246,239,.04)" }}>
-                      <span aria-hidden="true" style={{ width: "32px", height: "32px", borderRadius: "9px", background: "#B38553", display: "flex", alignItems: "center", justifyContent: "center", font: "600 11px 'JetBrains Mono', monospace", color: "#FBF6EF" }}>
+                      <span aria-hidden="true" style={{ width: "32px", height: "32px", borderRadius: "9px", background: "#B38553", display: "flex", alignItems: "center", justifyContent: "center", font: "600 11px var(--font-body)", color: "#FBF6EF" }}>
                         {t.ab}
                       </span>
                       <span style={{ fontSize: "15px", fontWeight: "500" }}>
@@ -202,21 +202,21 @@ export default class CaseStudyPage extends React.Component {
           </section>
           <section aria-labelledby="ba-h" style={{ padding: "96px 20px", background: "#FBF6EF", color: "#1A0129" }}>
             <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-              <p className="rv" style={{ margin: "0 0 12px", fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#5A189A" }}>
+              <p className="rv" style={{ margin: "0 0 12px", fontFamily: "var(--font-body)", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#5A189A" }}>
                 Before and after
               </p>
-              <h2 id="ba-h" className="rv" style={{ margin: "0 0 32px", fontSize: "clamp(28px, 4vw, 40px)", letterSpacing: "-0.02em" }}>
+              <h2 id="ba-h" className="rv" style={{ margin: "0 0 32px", fontSize: "clamp(24px, 3vw, 32px)", letterSpacing: "-0.02em" }}>
                 From a raw frame to a decision
               </h2>
               <div className="rv" style={{ position: "relative", aspectRatio: "16 / 9", borderRadius: "22px", overflow: "hidden", background: "#FFFFFF", boxShadow: "0 24px 60px rgba(26,1,41,.18)" }}>
                 <div className="gbg" style={{ position: "absolute", inset: "0", backgroundColor: "#5A189A", display: "flex", alignItems: "flex-end", padding: "20px" }}>
                   <span style={{ position: "absolute", left: "58%", top: "22%", width: "22%", height: "46%", border: "3px solid #FFC880", borderRadius: "6px" }}>
-                    <span style={{ position: "absolute", top: "-28px", left: "-3px", padding: "3px 8px", background: "#FFC880", color: "#1A0129", font: "600 12px 'JetBrains Mono', monospace" }}>
+                    <span style={{ position: "absolute", top: "-28px", left: "-3px", padding: "3px 8px", background: "#FFC880", color: "#1A0129", font: "600 12px var(--font-body)" }}>
                       person · 3.4 m · TTC 2.1 s
                     </span>
                   </span>
                   <span style={{ position: "absolute", left: "22%", top: "48%", width: "16%", height: "30%", border: "3px solid #FBF6EF", borderRadius: "6px" }}>
-                    <span style={{ position: "absolute", top: "-28px", left: "-3px", padding: "3px 8px", background: "#FBF6EF", color: "#1A0129", font: "600 12px 'JetBrains Mono', monospace" }}>
+                    <span style={{ position: "absolute", top: "-28px", left: "-3px", padding: "3px 8px", background: "#FBF6EF", color: "#1A0129", font: "600 12px var(--font-body)" }}>
                       bicycle · 6.0 m
                     </span>
                   </span>
@@ -255,7 +255,7 @@ export default class CaseStudyPage extends React.Component {
           </section>
           <section aria-labelledby="dl-h" style={{ padding: "96px 20px", background: "#1A0129" }}>
             <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-              <h2 id="dl-h" className="rv" style={{ margin: "0 0 12px", fontSize: "clamp(28px, 4vw, 40px)", letterSpacing: "-0.02em" }}>
+              <h2 id="dl-h" className="rv" style={{ margin: "0 0 12px", fontSize: "clamp(24px, 3vw, 32px)", letterSpacing: "-0.02em" }}>
                 Deliverables
               </h2>
               <p className="rv" style={{ margin: "0 0 32px", color: "#CBC2D2", fontSize: "16px" }}>
@@ -265,7 +265,7 @@ export default class CaseStudyPage extends React.Component {
                 {(v.shots || []).map((g, $index) => (
                   <React.Fragment key={$index}>
                     <figure className="rv" style={{ margin: "0" }}>
-                      <button type="button" className="thumb gbg" onClick={g.open} aria-label={g.aria} style={{ width: "100%", aspectRatio: "4 / 3", border: "0", borderRadius: "18px", backgroundColor: g.bg, display: "flex", alignItems: "center", justifyContent: "center", color: "#FBF6EF", font: "500 22px 'JetBrains Mono', monospace" }}>
+                      <button type="button" className="thumb gbg" onClick={g.open} aria-label={g.aria} style={{ width: "100%", aspectRatio: "4 / 3", border: "0", borderRadius: "18px", backgroundColor: g.bg, display: "flex", alignItems: "center", justifyContent: "center", color: "#FBF6EF", font: "500 22px var(--font-body)" }}>
                         {g.glyph}
                       </button>
                       <figcaption style={{ marginTop: "12px" }}>
@@ -284,14 +284,14 @@ export default class CaseStudyPage extends React.Component {
           </section>
           <section id="results" aria-labelledby="res-h" className="gbg lt" style={{ padding: "96px 20px", backgroundColor: "#E6D7FA" }}>
             <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
-              <h2 id="res-h" className="rv" style={{ margin: "0 0 40px", fontSize: "clamp(28px, 4vw, 40px)", letterSpacing: "-0.02em" }}>
+              <h2 id="res-h" className="rv" style={{ margin: "0 0 40px", fontSize: "clamp(24px, 3vw, 32px)", letterSpacing: "-0.02em" }}>
                 Results
               </h2>
               <div className="rs">
                 {(v.stats || []).map((s, $index) => (
                   <React.Fragment key={$index}>
                     <div style={{ padding: "26px", borderRadius: "20px", background: "#FFFFFF", border: "1px solid rgba(26,1,41,.1)" }}>
-                      <p style={{ margin: "0", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(36px, 5vw, 54px)", fontWeight: "700", lineHeight: "1", color: "#5A189A" }}>
+                      <p style={{ margin: "0", fontFamily: "var(--font-heading)", fontSize: "clamp(36px, 5vw, 54px)", fontWeight: "700", lineHeight: "1", color: "#5A189A" }}>
                         {s.val}
                         <span style={{ fontSize: ".5em", color: "#1A0129", marginLeft: "4px" }}>
                           {s.unit}
@@ -311,10 +311,10 @@ export default class CaseStudyPage extends React.Component {
           </section>
           <section aria-label="Next project" style={{ padding: "0 20px" }}>
             <a href="/projects" className="btn" style={{ display: "block", maxWidth: "1100px", margin: "96px auto", padding: "48px 36px", borderRadius: "28px", background: "#FFC880", color: "#1A0129", textDecoration: "none" }}>
-              <span style={{ display: "block", fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase" }}>
+              <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase" }}>
                 Next project
               </span>
-              <span style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "20px", marginTop: "12px", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(30px, 5vw, 52px)", fontWeight: "700", letterSpacing: "-0.02em" }}>
+              <span style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "20px", marginTop: "12px", fontFamily: "var(--font-heading)", fontSize: "clamp(30px, 5vw, 52px)", fontWeight: "700", letterSpacing: "-0.02em" }}>
                 RealGarden
                 <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
@@ -341,7 +341,7 @@ export default class CaseStudyPage extends React.Component {
               </svg>
             </button>
             <figure style={{ margin: "0", width: "100%", maxWidth: "960px" }}>
-              <div className="gbg" style={{ aspectRatio: "16 / 10", borderRadius: "16px", backgroundColor: v.lb.bg, display: "flex", alignItems: "center", justifyContent: "center", color: "#FBF6EF", font: "500 40px 'JetBrains Mono', monospace" }}>
+              <div className="gbg" style={{ aspectRatio: "16 / 10", borderRadius: "16px", backgroundColor: v.lb.bg, display: "flex", alignItems: "center", justifyContent: "center", color: "#FBF6EF", font: "500 40px var(--font-body)" }}>
                 {v.lb.glyph}
               </div>
               <figcaption style={{ marginTop: "16px", textAlign: "center", color: "#FBF6EF" }}>

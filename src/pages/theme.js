@@ -1,10 +1,12 @@
 // Shared styles appended to every page's CSS string.
 
-// Display type: Anton for h1 and section h2s. Small mono label h2s are left alone.
+// Type: Merriweather for headings, Poppins for everything else.
 const TYPE_CSS =
-  "h1,h2:not([style*=\"JetBrains\"]){font-family:Anton,'Space Grotesk',sans-serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:.005em!important}" +
-  "h1{font-size:clamp(48px,9vw,112px)!important;line-height:.95!important}" +
-  "h2:not([style*=\"JetBrains\"]){font-size:clamp(38px,5.6vw,68px)!important;line-height:.98!important}";
+  ":root{--font-heading:'Merriweather',Georgia,'Times New Roman',serif;--font-body:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif}" +
+  "body{font-family:var(--font-body)}button,input,select,textarea{font-family:inherit}" +
+  ".font-heading{font-family:var(--font-heading)!important}.font-body{font-family:var(--font-body)!important}" +
+  "h1,h2,h3{font-family:var(--font-heading)!important;text-transform:none;text-wrap:balance}h1{font-weight:900}" +
+  ".hero-h{font-size:30px;line-height:1.1;letter-spacing:-0.025em;font-weight:900}.hero-typed{white-space:nowrap;font-size:.85em!important}@media(min-width:768px){.hero-h{font-size:48px}.hero-typed{font-size:1em!important}}";
 
 // Light sections: warm paper background, ink text, white glass cards, faint violet grid.
 const LIGHT_CSS =

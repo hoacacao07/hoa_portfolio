@@ -21,10 +21,10 @@ export default class Nav extends React.Component {
     return (
       <>
         <style>{CSS}</style>
-      <div style={{ height: "72px", fontFamily: "Inter, system-ui, sans-serif", color: "#1A0129" }}>
+      <div style={{ height: "72px", fontFamily: "var(--font-body)", color: "#1A0129" }}>
         <header style={{ position: "fixed", top: "0", left: "0", right: "0", zIndex: "60", background: "rgba(251,246,239,.86)", backdropFilter: "blur(14px)", WebkitBackdropFilter: "blur(14px)", borderBottom: "1px solid rgba(26,1,41,.1)" }}>
           <nav aria-label="Primary" style={{ maxWidth: "1200px", height: "72px", margin: "0 auto", padding: "0 16px 0 20px", display: "flex", alignItems: "center", gap: "16px" }}>
-            <a href="/" aria-label="Hoa, home" style={{ flexShrink: "0", fontFamily: "'Space Grotesk', sans-serif", fontWeight: "700", fontSize: "22px", color: "#1A0129", textDecoration: "none" }}>
+            <a href="/" aria-label="Hoa, home" style={{ flexShrink: "0", fontFamily: "var(--font-heading)", fontWeight: "700", fontSize: "22px", color: "#1A0129", textDecoration: "none" }}>
               Hoa
               <span style={{ color: "#5A189A" }}>
                 .

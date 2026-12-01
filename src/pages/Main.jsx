@@ -2,7 +2,7 @@ import React from 'react';
 import { THEME_CSS } from './theme.js';
 import Nav from './Nav.jsx';
 
-const CSS = "html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:#1A0129;color:#FBF6EF;font-family:Inter,system-ui,sans-serif}*{box-sizing:border-box}a{color:#FFC880}a:hover{color:#FBF6EF}h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}\n.gbg{background-image:linear-gradient(rgba(157,78,221,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(157,78,221,.07) 1px,transparent 1px);background-size:56px 56px}\n.glass{background:rgba(251,246,239,.06);border:1px solid rgba(157,78,221,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}\n@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}@keyframes blink{50%{opacity:0}}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(157,78,221,.55)}70%,100%{box-shadow:0 0 0 14px rgba(157,78,221,0)}}@keyframes mq{to{transform:translateX(-50%)}}@keyframes wheel{0%{transform:translateY(0);opacity:1}80%,100%{transform:translateY(12px);opacity:0}}@keyframes draw{to{stroke-dashoffset:0}}@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}\n.fi{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.rv{animation:up .8s cubic-bezier(.2,.7,.2,1) both}\n@supports (animation-timeline:view()){.rv{animation-timeline:view();animation-range:entry 0% entry 40%}.st>.rv:nth-child(2){animation-range:entry 6% entry 46%}.st>.rv:nth-child(3){animation-range:entry 12% entry 52%}.st>.rv:nth-child(4){animation-range:entry 18% entry 58%}.st>.rv:nth-child(5){animation-range:entry 24% entry 64%}.st>.rv:nth-child(6){animation-range:entry 30% entry 70%}}\n.btn{transition:transform .2s,background-color .2s,color .2s}.btn:hover{transform:translateY(-2px)}.pulse{animation:pulse 2.4s infinite}.soc{transition:transform .2s}.soc:hover{transform:scale(1.15)}\n.card{transition:transform .3s}.card:hover{transform:translateY(-4px)}.card .ov{opacity:0;transition:opacity .25s}.card:hover .ov,.card:focus-within .ov{opacity:1}\n.tab{cursor:pointer;transition:background-color .2s,color .2s}.tab:hover{color:#FBF6EF}.tab.on{background:#FFC880;color:#1A0129;border-color:#FFC880}\n.node{transition:transform .25s,box-shadow .25s}.node:hover,.node.on{transform:translate(-50%,-50%) scale(1.12)!important;box-shadow:0 0 0 6px rgba(157,78,221,.22)}\n.mq{animation:mq 70s linear infinite}.mqw:hover .mq{animation-play-state:paused}.mq>article:nth-child(even){margin-top:44px}\n.hg,.ab,.ct{display:grid;gap:40px}.sv,.ps,.fw,.ex{display:grid;gap:20px}.mas{columns:1;column-gap:24px}.dl{display:none}\n.tli{display:grid;grid-template-columns:40px minmax(0,1fr);gap:16px;position:relative}.tline{left:19px}.tli .dot{grid-column:1;grid-row:1}.tli .box{grid-column:2;grid-row:1}\n@media(min-width:720px){.mas{columns:2}.sv,.fw,.ex{grid-template-columns:repeat(3,minmax(0,1fr))}.ps{grid-template-columns:repeat(4,minmax(0,1fr))}.dl{display:block}}\n@media(min-width:960px){.hg{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center}.ab{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}.ct{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.mas{columns:3}.tline{left:calc(50% - 1px)}.tli{grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr)}.tli .dot{grid-column:2}.tli .box{grid-column:1;text-align:right}.tli:nth-child(even) .box{grid-column:3;text-align:left}.tli .tags{justify-content:flex-end}.tli:nth-child(even) .tags{justify-content:flex-start}}\n@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}" + THEME_CSS;
+const CSS = "html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:#1A0129;color:#FBF6EF;font-family:var(--font-body)}*{box-sizing:border-box}a{color:#FFC880}a:hover{color:#FBF6EF}h1,h2,h3{font-family:var(--font-heading)}\n.gbg{background-image:linear-gradient(rgba(157,78,221,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(157,78,221,.07) 1px,transparent 1px);background-size:56px 56px}\n.glass{background:rgba(251,246,239,.06);border:1px solid rgba(157,78,221,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}\n@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}@keyframes blink{50%{opacity:0}}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(157,78,221,.55)}70%,100%{box-shadow:0 0 0 14px rgba(157,78,221,0)}}@keyframes mq{to{transform:translateX(-50%)}}@keyframes wheel{0%{transform:translateY(0);opacity:1}80%,100%{transform:translateY(12px);opacity:0}}@keyframes draw{to{stroke-dashoffset:0}}@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}\n.fi{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.rv{animation:up .8s cubic-bezier(.2,.7,.2,1) both}\n@supports (animation-timeline:view()){.rv{animation-timeline:view();animation-range:entry 0% entry 40%}.st>.rv:nth-child(2){animation-range:entry 6% entry 46%}.st>.rv:nth-child(3){animation-range:entry 12% entry 52%}.st>.rv:nth-child(4){animation-range:entry 18% entry 58%}.st>.rv:nth-child(5){animation-range:entry 24% entry 64%}.st>.rv:nth-child(6){animation-range:entry 30% entry 70%}}\n.btn{transition:transform .2s,background-color .2s,color .2s}.btn:hover{transform:translateY(-2px)}.pulse{animation:pulse 2.4s infinite}.soc{transition:transform .2s}.soc:hover{transform:scale(1.15)}\n.card{transition:transform .3s}.card:hover{transform:translateY(-4px)}.card .ov{opacity:0;transition:opacity .25s}.card:hover .ov,.card:focus-within .ov{opacity:1}\n.tab{cursor:pointer;transition:background-color .2s,color .2s}.tab:hover{color:#FBF6EF}.tab.on{background:#FFC880;color:#1A0129;border-color:#FFC880}\n.node{transition:transform .25s,box-shadow .25s}.node:hover,.node.on{transform:translate(-50%,-50%) scale(1.12)!important;box-shadow:0 0 0 6px rgba(157,78,221,.22)}\n.mq{animation:mq 70s linear infinite}.mqw:hover .mq{animation-play-state:paused}.mq>article:nth-child(even){margin-top:44px}\n.hg,.ab,.ct{display:grid;gap:40px}.sv,.ps,.fw,.ex{display:grid;gap:20px}.mas{columns:1;column-gap:24px}.dl{display:none}\n.tli{display:grid;grid-template-columns:40px minmax(0,1fr);gap:16px;position:relative}.tline{left:19px}.tli .dot{grid-column:1;grid-row:1}.tli .box{grid-column:2;grid-row:1}\n@media(min-width:720px){.mas{columns:2}.sv,.fw,.ex{grid-template-columns:repeat(3,minmax(0,1fr))}.ps{grid-template-columns:repeat(4,minmax(0,1fr))}.dl{display:block}}\n@media(min-width:960px){.hg{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center}.ab{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}.ct{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.mas{columns:3}.tline{left:calc(50% - 1px)}.tli{grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr)}.tli .dot{grid-column:2}.tli .box{grid-column:1;text-align:right}.tli:nth-child(even) .box{grid-column:3;text-align:left}.tli .tags{justify-content:flex-end}.tli:nth-child(even) .tags{justify-content:flex-start}}\n@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}" + THEME_CSS;
 
 // Diagonal marquee band between the skills section and Featured work.
 const BAND_CSS = "@keyframes band{to{transform:translateX(-50%)}}.band{animation:band 40s linear infinite}";
@@ -127,18 +127,18 @@ export default class MainPage extends React.Component {
               </div>
             </div>
             <div className="hg" style={{ position: "relative", zIndex: "2", flexGrow: "1", width: "100%", maxWidth: "1200px", margin: "0 auto", padding: "40px 20px 120px" }}>
-              <div>
+              <div style={{ minWidth: "0" }}>
                 <p className="fi glass" style={{ display: "inline-flex", alignItems: "center", gap: "10px", margin: "0 0 28px", padding: "8px 14px", borderRadius: "999px", fontSize: "13px", color: "#5B4863", animationDelay: ".1s" }}>
                   <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#FF9100" }}>
                   </span>
                   Open to Summer 2027 AI internships
                 </p>
-                <h1 className="fi" style={{ margin: "0", fontSize: "clamp(40px, 7vw, 76px)", lineHeight: "1.02", letterSpacing: "-0.03em", fontWeight: "700", animationDelay: ".25s" }}>
+                <h1 className="fi font-heading hero-h" style={{ margin: "0", animationDelay: ".25s" }}>
                   I build
                   <br />
-                  <span style={{ display: "inline-block", minHeight: "1.05em", color: "#5A189A", fontFamily: "'JetBrains Mono', monospace", fontWeight: "500", fontSize: ".5em", letterSpacing: "-0.04em", textTransform: "none" }}>
+                  <span className="font-heading hero-typed" style={{ display: "inline-block", minHeight: "1.1em", color: "#5A189A", fontStyle: "italic", fontWeight: "inherit", fontSize: "1em", letterSpacing: "inherit" }}>
                     {v.typed}
-                    <span aria-hidden="true" style={{ display: "inline-block", width: ".5em", height: ".9em", marginLeft: "4px", verticalAlign: "-0.08em", background: "#5A189A", animation: "blink 1s steps(1) infinite" }}>
+                    <span aria-hidden="true" style={{ display: "inline-block", width: "3px", height: ".9em", marginLeft: "4px", verticalAlign: "-0.08em", background: "#5A189A", animation: "blink 1s steps(1) infinite" }}>
                     </span>
                   </span>
                   <br />
@@ -164,31 +164,44 @@ export default class MainPage extends React.Component {
                     Download CV
                   </a>
                 </div>
-                <ul className="fi" style={{ listStyle: "none", display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "12px", padding: "0", margin: "44px 0 0", maxWidth: "560px", animationDelay: ".75s" }}>
-                  <li className="glass" style={{ padding: "14px 16px", borderRadius: "16px" }}>
-                    <strong style={{ display: "block", fontFamily: "'Space Grotesk', sans-serif", fontSize: "26px", color: "#1A0129" }}>
+                <ul className="fi" aria-label="Awards" style={{ listStyle: "none", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "14px", padding: "0", margin: "44px 0 0", maxWidth: "640px", animationDelay: ".75s" }}>
+                  <li style={{ display: "flex", flexDirection: "column", gap: "10px", padding: "22px", borderRadius: "22px", background: "#FFC880", color: "#1A0129", boxShadow: "0 14px 30px rgba(26,1,41,.14)" }}>
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1A0129" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z" />
+                      <path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3" />
+                    </svg>
+                    <strong style={{ display: "block", fontFamily: "var(--font-heading)", fontWeight: "900", fontSize: "56px", lineHeight: ".9" }}>
                       1x
                     </strong>
-                    <span style={{ fontSize: "13px", color: "#5B4863" }}>
+                    <span style={{ fontSize: "17px", fontWeight: "700" }}>
                       Hackathon winner
                     </span>
+                    <span style={{ fontSize: "13px", lineHeight: "1.45", color: "#3C096C" }}>
+                      Best Use of Google Gemini API, HackJam 2026, 45+ teams
+                    </span>
                   </li>
-                  <li className="glass" style={{ padding: "14px 16px", borderRadius: "16px" }}>
-                    <strong style={{ display: "block", fontFamily: "'Space Grotesk', sans-serif", fontSize: "26px", color: "#1A0129" }}>
+                  <li style={{ display: "flex", flexDirection: "column", gap: "10px", padding: "22px", borderRadius: "22px", background: "#1A0129", color: "#FBF6EF", boxShadow: "0 14px 30px rgba(26,1,41,.14)" }}>
+                    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFC880" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5z" />
+                    </svg>
+                    <strong style={{ display: "block", fontFamily: "var(--font-heading)", fontWeight: "900", fontSize: "56px", lineHeight: ".9", color: "#FFC880" }}>
                       4.0
                     </strong>
-                    <span style={{ fontSize: "13px", color: "#5B4863" }}>
+                    <span style={{ fontSize: "17px", fontWeight: "700" }}>
                       GPA, Dean's List twice
+                    </span>
+                    <span style={{ fontSize: "13px", lineHeight: "1.45", color: "#CBC2D2" }}>
+                      Fall 2025 and Spring 2026, University of South Florida
                     </span>
                   </li>
                 </ul>
               </div>
               <div className="fi" style={{ display: "flex", flexDirection: "column", gap: "14px", animationDelay: ".5s", transform: v.t6 }}>
-                <p style={{ margin: "0", fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#6E5F78" }}>
+                <p style={{ margin: "0", fontFamily: "var(--font-body)", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#6E5F78" }}>
                   Now building
                 </p>
                 <article className="glass" style={{ padding: "20px", borderRadius: "20px" }}>
-                  <p style={{ margin: "0 0 6px", fontSize: "12px", color: "#5A189A", fontFamily: "'JetBrains Mono', monospace" }}>
+                  <p style={{ margin: "0 0 6px", fontSize: "12px", color: "#5A189A", fontFamily: "var(--font-body)" }}>
                     Moffitt Cancer Center
                   </p>
                   <h3 style={{ margin: "0 0 6px", fontSize: "18px" }}>
@@ -199,7 +212,7 @@ export default class MainPage extends React.Component {
                   </p>
                 </article>
                 <article className="glass" style={{ padding: "20px", borderRadius: "20px", marginLeft: "24px" }}>
-                  <p style={{ margin: "0 0 6px", fontSize: "12px", color: "#5A189A", fontFamily: "'JetBrains Mono', monospace" }}>
+                  <p style={{ margin: "0 0 6px", fontSize: "12px", color: "#5A189A", fontFamily: "var(--font-body)" }}>
                     SASE Delivery Robot
                   </p>
                   <h3 style={{ margin: "0 0 6px", fontSize: "18px" }}>
@@ -210,7 +223,7 @@ export default class MainPage extends React.Component {
                   </p>
                 </article>
                 <article className="glass" style={{ padding: "20px", borderRadius: "20px" }}>
-                  <p style={{ margin: "0 0 6px", fontSize: "12px", color: "#5A189A", fontFamily: "'JetBrains Mono', monospace" }}>
+                  <p style={{ margin: "0 0 6px", fontSize: "12px", color: "#5A189A", fontFamily: "var(--font-body)" }}>
                     Diamond Cafe app
                   </p>
                   <h3 style={{ margin: "0 0 6px", fontSize: "18px" }}>
@@ -233,10 +246,10 @@ export default class MainPage extends React.Component {
           <section id="skills" aria-labelledby="skills-h" className="gbg" style={{ backgroundColor: "#1A0129", padding: "112px 20px 136px" }}>
             <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
               <div className="rv" style={{ maxWidth: "640px" }}>
-                <p style={{ margin: "0 0 14px", fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#FFC880" }}>
+                <p style={{ margin: "0 0 14px", fontFamily: "var(--font-body)", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#FFC880" }}>
                   Skills
                 </p>
-                <h2 id="skills-h" style={{ margin: "0 0 14px", fontSize: "clamp(32px, 4.5vw, 48px)", lineHeight: "1.1", letterSpacing: "-0.02em" }}>
+                <h2 id="skills-h" style={{ margin: "0 0 14px", fontSize: "clamp(26px, 3.4vw, 36px)", lineHeight: "1.1", letterSpacing: "-0.02em" }}>
                   A constellation, not a checklist.
                 </h2>
                 <p style={{ margin: "0", fontSize: "17px", lineHeight: "1.6", color: "#CBC2D2" }}>
@@ -277,10 +290,10 @@ export default class MainPage extends React.Component {
                 </div>
                 <div className="glass" aria-live="polite" style={{ padding: "22px 24px", borderRadius: "20px", display: "flex", flexWrap: "wrap", gap: "20px 40px", alignItems: "center" }}>
                   <div style={{ minWidth: "180px" }}>
-                    <p style={{ margin: "0 0 4px", fontSize: "12px", color: "#FFC880", fontFamily: "'JetBrains Mono', monospace" }}>
+                    <p style={{ margin: "0 0 4px", fontSize: "12px", color: "#FFC880", fontFamily: "var(--font-body)" }}>
                       {v.active.cat}
                     </p>
-                    <h3 style={{ margin: "0", fontSize: "26px" }}>
+                    <h3 style={{ margin: "0", fontSize: "24px" }}>
                       {v.active.name}
                     </h3>
                   </div>
@@ -306,7 +319,7 @@ export default class MainPage extends React.Component {
           </section>
           <div aria-hidden="true" style={{ position: "relative", zIndex: "3", height: "0" }}>
             <div style={{ position: "absolute", left: "-5%", width: "110%", top: "-34px", height: "68px", display: "flex", alignItems: "center", overflow: "hidden", background: "#FFC880", color: "#1A0129", transform: "rotate(-2.2deg)", boxShadow: "0 12px 30px rgba(26,1,41,.35)" }}>
-              <div className="band" style={{ display: "flex", width: "max-content", whiteSpace: "nowrap", fontFamily: "Anton, 'Space Grotesk', sans-serif", fontSize: "30px", textTransform: "uppercase", lineHeight: "1" }}>
+              <div className="band" style={{ display: "flex", width: "max-content", whiteSpace: "nowrap", fontFamily: "var(--font-heading)", fontSize: "30px", textTransform: "uppercase", lineHeight: "1" }}>
                 {v.band.map((r) => (
                   <React.Fragment key={r}>
                     {BAND_ITEMS.map((t, i) => (
@@ -326,10 +339,10 @@ export default class MainPage extends React.Component {
             <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
               <div className="rv" style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-end", justifyContent: "space-between", gap: "20px", marginBottom: "36px" }}>
                 <div>
-                  <p style={{ margin: "0 0 14px", fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#FFC880" }}>
+                  <p style={{ margin: "0 0 14px", fontFamily: "var(--font-body)", fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#FFC880" }}>
                     Featured work
                   </p>
-                  <h2 id="feat-h" style={{ margin: "0", fontSize: "clamp(30px, 4.5vw, 46px)", lineHeight: "1.1", letterSpacing: "-0.02em" }}>
+                  <h2 id="feat-h" style={{ margin: "0", fontSize: "clamp(26px, 3.4vw, 36px)", lineHeight: "1.1", letterSpacing: "-0.02em" }}>
                     Three projects to start with
                   </h2>
                 </div>
@@ -343,12 +356,12 @@ export default class MainPage extends React.Component {
               <div className="fw st">
                 <a href="/case-study" className="card rv" style={{ display: "block", borderRadius: "22px", overflow: "hidden", background: "#1A0129", border: "1px solid rgba(157,78,221,.25)", textDecoration: "none", color: "#FBF6EF" }}>
                   <div className="gbg" style={{ height: "200px", backgroundColor: "#5A189A", display: "flex", alignItems: "flex-end", padding: "20px" }}>
-                    <span aria-hidden="true" style={{ font: "500 30px 'JetBrains Mono', monospace" }}>
+                    <span aria-hidden="true" style={{ font: "500 30px var(--font-body)" }}>
                       YOLOE
                     </span>
                   </div>
                   <div style={{ padding: "20px 22px 24px" }}>
-                    <p style={{ margin: "0 0 8px", fontSize: "12px", color: "#FFC880", fontFamily: "'JetBrains Mono', monospace" }}>
+                    <p style={{ margin: "0 0 8px", fontSize: "12px", color: "#FFC880", fontFamily: "var(--font-body)" }}>
                       Robotics · Autonomy
                     </p>
                     <h3 style={{ margin: "0 0 8px", fontSize: "21px" }}>
@@ -361,12 +374,12 @@ export default class MainPage extends React.Component {
                 </a>
                 <a href="/projects" className="card rv" style={{ display: "block", borderRadius: "22px", overflow: "hidden", background: "#1A0129", border: "1px solid rgba(157,78,221,.25)", textDecoration: "none", color: "#FBF6EF" }}>
                   <div className="gbg" style={{ height: "200px", backgroundColor: "#B38553", display: "flex", alignItems: "flex-end", padding: "20px" }}>
-                    <span aria-hidden="true" style={{ font: "500 30px 'JetBrains Mono', monospace" }}>
+                    <span aria-hidden="true" style={{ font: "500 30px var(--font-body)" }}>
                       14 tools
                     </span>
                   </div>
                   <div style={{ padding: "20px 22px 24px" }}>
-                    <p style={{ margin: "0 0 8px", fontSize: "12px", color: "#FFC880", fontFamily: "'JetBrains Mono', monospace" }}>
+                    <p style={{ margin: "0 0 8px", fontSize: "12px", color: "#FFC880", fontFamily: "var(--font-body)" }}>
                       Sustainability · HackJam 2026
                     </p>
                     <h3 style={{ margin: "0 0 8px", fontSize: "21px" }}>
@@ -379,12 +392,12 @@ export default class MainPage extends React.Component {
                 </a>
                 <a href="/projects" className="card rv" style={{ display: "block", borderRadius: "22px", overflow: "hidden", background: "#1A0129", border: "1px solid rgba(157,78,221,.25)", textDecoration: "none", color: "#FBF6EF" }}>
                   <div className="gbg" style={{ height: "200px", backgroundColor: "#440052", display: "flex", alignItems: "flex-end", padding: "20px" }}>
-                    <span aria-hidden="true" style={{ font: "500 30px 'JetBrains Mono', monospace" }}>
+                    <span aria-hidden="true" style={{ font: "500 30px var(--font-body)" }}>
                       S(t)
                     </span>
                   </div>
                   <div style={{ padding: "20px 22px 24px" }}>
-                    <p style={{ margin: "0 0 8px", fontSize: "12px", color: "#FFC880", fontFamily: "'JetBrains Mono', monospace" }}>
+                    <p style={{ margin: "0 0 8px", fontSize: "12px", color: "#FFC880", fontFamily: "var(--font-body)" }}>
                       Healthcare · Moffitt
                     </p>
                     <h3 style={{ margin: "0 0 8px", fontSize: "21px" }}>
@@ -400,12 +413,12 @@ export default class MainPage extends React.Component {
           </section>
           <section aria-labelledby="ex-h" className="lt" style={{ backgroundColor: "#E6D7FA", color: "#1A0129", padding: "104px 20px" }}>
             <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
-              <h2 id="ex-h" className="rv" style={{ margin: "0 0 32px", fontSize: "clamp(28px, 4vw, 40px)", letterSpacing: "-0.02em" }}>
+              <h2 id="ex-h" className="rv" style={{ margin: "0 0 32px", fontSize: "clamp(24px, 3vw, 32px)", letterSpacing: "-0.02em" }}>
                 Get to know me
               </h2>
               <div className="ex st">
                 <a href="/projects" className="card glass rv" style={{ display: "flex", flexDirection: "column", gap: "10px", padding: "28px", borderRadius: "22px", textDecoration: "none", color: "#1A0129" }}>
-                  <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", color: "#5A189A" }}>
+                  <span style={{ fontFamily: "var(--font-body)", fontSize: "12px", color: "#5A189A" }}>
                     01 · Projects
                   </span>
                   <h3 style={{ margin: "0", fontSize: "22px" }}>
@@ -416,7 +429,7 @@ export default class MainPage extends React.Component {
                   </p>
                 </a>
                 <a href="/experience" className="card glass rv" style={{ display: "flex", flexDirection: "column", gap: "10px", padding: "28px", borderRadius: "22px", textDecoration: "none", color: "#1A0129" }}>
-                  <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", color: "#5A189A" }}>
+                  <span style={{ fontFamily: "var(--font-body)", fontSize: "12px", color: "#5A189A" }}>
                     02 · Experience
                   </span>
                   <h3 style={{ margin: "0", fontSize: "22px" }}>
@@ -427,7 +440,7 @@ export default class MainPage extends React.Component {
                   </p>
                 </a>
                 <a href="/Minh_Hoa_Vu_Resume.pdf" download="Minh_Hoa_Vu_Resume.pdf" className="card glass rv" style={{ display: "flex", flexDirection: "column", gap: "10px", padding: "28px", borderRadius: "22px", textDecoration: "none", color: "#1A0129" }}>
-                  <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", color: "#5A189A" }}>
+                  <span style={{ fontFamily: "var(--font-body)", fontSize: "12px", color: "#5A189A" }}>
                     03 · Resume
                   </span>
                   <h3 style={{ margin: "0", fontSize: "22px" }}>
@@ -439,7 +452,7 @@ export default class MainPage extends React.Component {
                 </a>
               </div>
               <div className="rv" style={{ marginTop: "56px", padding: "40px 32px", borderRadius: "28px", background: "#1A0129", color: "#FBF6EF", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "20px" }}>
-                <h3 style={{ margin: "0", fontSize: "clamp(24px, 3.5vw, 36px)", letterSpacing: "-0.02em", maxWidth: "620px" }}>
+                <h3 style={{ margin: "0", fontSize: "clamp(22px, 2.8vw, 30px)", letterSpacing: "-0.02em", maxWidth: "620px" }}>
                   Hiring for Summer 2027 or have a project in mind?
                 </h3>
                 <a href="/contact" className="btn" style={{ display: "inline-flex", alignItems: "center", minHeight: "52px", padding: "0 26px", borderRadius: "999px", background: "#FFC880", color: "#1A0129", fontWeight: "600", textDecoration: "none" }}>
@@ -451,7 +464,7 @@ export default class MainPage extends React.Component {
         </main>
         <footer style={{ background: "#1A0129", borderTop: "1px solid rgba(157,78,221,.15)", padding: "40px 20px" }}>
           <div style={{ maxWidth: "1200px", margin: "0 auto", display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "20px" }}>
-            <a href="/" style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: "700", fontSize: "20px", color: "#FBF6EF", textDecoration: "none" }}>
+            <a href="/" style={{ fontFamily: "var(--font-heading)", fontWeight: "700", fontSize: "20px", color: "#FBF6EF", textDecoration: "none" }}>
               Hoa
               <span style={{ color: "#FFC880" }}>
                 .

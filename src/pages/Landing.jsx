@@ -1,7 +1,7 @@
 import React from 'react';
 import { THEME_CSS } from './theme.js';
 
-const CSS = "body{margin:0;background:#1A0129;color:#FBF6EF;font-family:Inter,system-ui,sans-serif}*{box-sizing:border-box}a{color:#FFC880}a:hover{color:#FBF6EF}h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}\n.gbg{background-image:linear-gradient(rgba(157,78,221,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(157,78,221,.07) 1px,transparent 1px);background-size:56px 56px}\n@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}@keyframes blink{50%{opacity:0}}\n.fi{animation:up .8s cubic-bezier(.2,.7,.2,1) both}.btn{transition:transform .2s}.btn:hover{transform:translateY(-2px)}\n.row{transition:background-color .2s}.row:hover{background-color:rgba(157,78,221,.08)}\n.pf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.wk{display:grid;gap:6px 24px;grid-template-columns:minmax(0,1fr)}\n@media(min-width:760px){.wk{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.3fr) 24px;align-items:center}}\n@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}" + THEME_CSS;
+const CSS = "body{margin:0;background:#1A0129;color:#FBF6EF;font-family:var(--font-body)}*{box-sizing:border-box}a{color:#FFC880}a:hover{color:#FBF6EF}h1,h2,h3{font-family:var(--font-heading)}\n.gbg{background-image:linear-gradient(rgba(157,78,221,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(157,78,221,.07) 1px,transparent 1px);background-size:56px 56px}\n@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}@keyframes blink{50%{opacity:0}}\n.fi{animation:up .8s cubic-bezier(.2,.7,.2,1) both}.btn{transition:transform .2s}.btn:hover{transform:translateY(-2px)}\n.row{transition:background-color .2s}.row:hover{background-color:rgba(157,78,221,.08)}\n.pf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.wk{display:grid;gap:6px 24px;grid-template-columns:minmax(0,1fr)}\n@media(min-width:760px){.wk{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.3fr) 24px;align-items:center}}\n@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}" + THEME_CSS;
 
 export default class LandingPage extends React.Component {
   constructor(props) {
@@ -31,7 +31,7 @@ export default class LandingPage extends React.Component {
         <style>{CSS}</style>
       <div className="gbg" style={{ minHeight: "100vh", backgroundColor: "#1A0129", display: "flex", flexDirection: "column" }}>
         <nav aria-label="Primary" style={{ width: "100%", maxWidth: "1040px", margin: "0 auto", padding: "20px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px" }}>
-          <a href="#top" style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: "700", fontSize: "22px", color: "#FBF6EF", textDecoration: "none" }}>
+          <a href="#top" style={{ fontFamily: "var(--font-heading)", fontWeight: "700", fontSize: "22px", color: "#FBF6EF", textDecoration: "none" }}>
             Hoa
             <span style={{ color: "#FFC880" }}>
               .
@@ -53,10 +53,10 @@ export default class LandingPage extends React.Component {
               </span>
               Open to Summer 2027 AI internships
             </p>
-            <h1 id="hero-h" className="fi" style={{ margin: "0", fontSize: "clamp(40px, 7.5vw, 80px)", lineHeight: "1.02", letterSpacing: "-0.03em", animationDelay: ".1s" }}>
+            <h1 id="hero-h" className="fi" style={{ margin: "0", fontSize: "clamp(30px, 4.5vw, 48px)", lineHeight: "1.02", letterSpacing: "-0.03em", animationDelay: ".1s" }}>
               I build AI that holds up in the real world.
             </h1>
-            <p className="fi" aria-hidden="true" style={{ margin: "20px 0 0", minHeight: "1.4em", fontFamily: "'JetBrains Mono', monospace", fontSize: "clamp(18px, 2.4vw, 24px)", color: "#FFC880", animationDelay: ".2s" }}>
+            <p className="fi" aria-hidden="true" style={{ margin: "20px 0 0", minHeight: "1.4em", fontFamily: "var(--font-body)", fontSize: "clamp(18px, 2.4vw, 24px)", color: "#FFC880", animationDelay: ".2s" }}>
               &gt; {v.typed}
               <span style={{ display: "inline-block", width: ".55em", height: "1em", marginLeft: "4px", verticalAlign: "-0.15em", background: "#FFC880", animation: "blink 1s steps(1) infinite" }}>
               </span>
@@ -77,7 +77,7 @@ export default class LandingPage extends React.Component {
             </div>
             <ul className="pf fi" style={{ listStyle: "none", padding: "0", margin: "48px 0 0", animationDelay: ".5s" }}>
               <li style={{ padding: "16px", borderRadius: "16px", background: "rgba(251,246,239,.05)", border: "1px solid rgba(157,78,221,.18)" }}>
-                <strong style={{ display: "block", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(24px, 4vw, 34px)" }}>
+                <strong style={{ display: "block", fontFamily: "var(--font-heading)", fontSize: "clamp(24px, 4vw, 34px)" }}>
                   1x
                 </strong>
                 <span style={{ fontSize: "13px", color: "#CBC2D2" }}>
@@ -85,7 +85,7 @@ export default class LandingPage extends React.Component {
                 </span>
               </li>
               <li style={{ padding: "16px", borderRadius: "16px", background: "rgba(251,246,239,.05)", border: "1px solid rgba(157,78,221,.18)" }}>
-                <strong style={{ display: "block", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(24px, 4vw, 34px)" }}>
+                <strong style={{ display: "block", fontFamily: "var(--font-heading)", fontSize: "clamp(24px, 4vw, 34px)" }}>
                   0
                 </strong>
                 <span style={{ fontSize: "13px", color: "#CBC2D2" }}>
@@ -93,7 +93,7 @@ export default class LandingPage extends React.Component {
                 </span>
               </li>
               <li style={{ padding: "16px", borderRadius: "16px", background: "rgba(251,246,239,.05)", border: "1px solid rgba(157,78,221,.18)" }}>
-                <strong style={{ display: "block", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(24px, 4vw, 34px)" }}>
+                <strong style={{ display: "block", fontFamily: "var(--font-heading)", fontSize: "clamp(24px, 4vw, 34px)" }}>
                   4.0
                 </strong>
                 <span style={{ fontSize: "13px", color: "#CBC2D2" }}>
@@ -103,13 +103,13 @@ export default class LandingPage extends React.Component {
             </ul>
           </section>
           <section aria-labelledby="projects-h">
-            <h2 id="projects-h" style={{ margin: "0 0 20px", fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", fontWeight: "500", letterSpacing: ".14em", textTransform: "uppercase", color: "#FFC880" }}>
+            <h2 id="projects-h" style={{ margin: "0 0 20px", fontFamily: "var(--font-body)", fontSize: "12px", fontWeight: "500", letterSpacing: ".14em", textTransform: "uppercase", color: "#FFC880" }}>
               Selected <span style={{ color: "#5A189A" }}>projects</span>
             </h2>
             <ul style={{ listStyle: "none", padding: "0", margin: "0", borderTop: "1px solid rgba(157,78,221,.2)" }}>
               <li style={{ borderBottom: "1px solid rgba(157,78,221,.2)" }}>
                 <a href="/case-study" className="row wk" style={{ padding: "22px 12px", color: "#FBF6EF", textDecoration: "none" }}>
-                  <strong style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "21px" }}>
+                  <strong style={{ fontFamily: "var(--font-heading)", fontSize: "21px" }}>
                     SASE Delivery Robot
                   </strong>
                   <span style={{ fontSize: "14px", color: "#A8A2AB" }}>
@@ -125,7 +125,7 @@ export default class LandingPage extends React.Component {
               </li>
               <li style={{ borderBottom: "1px solid rgba(157,78,221,.2)" }}>
                 <a href="/projects" className="row wk" style={{ padding: "22px 12px", color: "#FBF6EF", textDecoration: "none" }}>
-                  <strong style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "21px" }}>
+                  <strong style={{ fontFamily: "var(--font-heading)", fontSize: "21px" }}>
                     Meeting Assistant
                   </strong>
                   <span style={{ fontSize: "14px", color: "#A8A2AB" }}>
@@ -141,7 +141,7 @@ export default class LandingPage extends React.Component {
               </li>
               <li style={{ borderBottom: "1px solid rgba(157,78,221,.2)" }}>
                 <a href="/projects" className="row wk" style={{ padding: "22px 12px", color: "#FBF6EF", textDecoration: "none" }}>
-                  <strong style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "21px" }}>
+                  <strong style={{ fontFamily: "var(--font-heading)", fontSize: "21px" }}>
                     RealGarden
                   </strong>
                   <span style={{ fontSize: "14px", color: "#A8A2AB" }}>
@@ -157,7 +157,7 @@ export default class LandingPage extends React.Component {
               </li>
               <li style={{ borderBottom: "1px solid rgba(157,78,221,.2)" }}>
                 <a href="/projects" className="row wk" style={{ padding: "22px 12px", color: "#FBF6EF", textDecoration: "none" }}>
-                  <strong style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "21px" }}>
+                  <strong style={{ fontFamily: "var(--font-heading)", fontSize: "21px" }}>
                     Mortality Risk Models
                   </strong>
                   <span style={{ fontSize: "14px", color: "#A8A2AB" }}>
@@ -175,7 +175,7 @@ export default class LandingPage extends React.Component {
           </section>
           <section aria-labelledby="cta-h" style={{ padding: "40px 32px", borderRadius: "28px", background: "#FFC880", color: "#1A0129", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "24px" }}>
             <div>
-              <h2 id="cta-h" style={{ margin: "0 0 8px", fontSize: "clamp(26px, 4vw, 38px)", letterSpacing: "-0.02em" }}>
+              <h2 id="cta-h" style={{ margin: "0 0 8px", fontSize: "clamp(24px, 3vw, 32px)", letterSpacing: "-0.02em" }}>
                 Let's build something useful.
               </h2>
               <p style={{ margin: "0", fontSize: "16px", color: "#3C096C" }}>
